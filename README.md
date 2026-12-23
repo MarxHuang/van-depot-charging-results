@@ -10,6 +10,7 @@ Start with [fleet requirements](table2.csv) and [feeder requirements](table3.csv
 - [Seasonal service](service.csv) compares 488 background demand peaks, two for each of 244 sites. Each target is the highest admissible seasonal peak under ordinary notice and 20 additional units, optimised for that season alone. The retained fraction measures **peak background demand**. Vehicle energy requests stay fixed.
 - [Phase currents](currents.csv) covers the 239 sites that retain both targets at 11 additional units. [Recovery](recovery.csv) shows how the next curtailment changes the starts after the first one.
 - [Matched requests](matched_requests.csv) and [matched schedules](matched_control.csv) hold all vehicle return times fixed and redistribute energy among three vans.
+- [Optimal timetables](optimal_timetables.csv) and [site results](optimal_sites.csv) give the two four-update schedules that attain 15 units under phase limits. Both use 23:00, 00:00 and 01:30. The fourth update can be at 22:00 or 01:00.
 
 The [data dictionary](DATA_DICTIONARY.md) describes the files, units, identifiers and comparison groups. All CSV files use UTF-8. The checksums in [SHA256SUMS.txt](SHA256SUMS.txt) identify this version.
 
