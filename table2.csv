@@ -1,0 +1,6 @@
+fleet,step_min,occupied,hours,ordinary,hourly_23,fleet_times
+Midpoint,30,219,109.5,20,12,11
+Lower quartile,30,219,109.5,22,13,12
+Upper quartile,30,221,110.5,24,16,16
+Midpoint,15,416,104.0,10,7,6
+Equal energy,30,196,98.0,35,30,30
